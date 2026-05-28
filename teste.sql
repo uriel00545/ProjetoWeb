@@ -1,0 +1,1 @@
+alter table ambulatorio add column qnt int;
